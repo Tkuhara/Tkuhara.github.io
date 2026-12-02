@@ -365,6 +365,9 @@ export const PRESENTATIONS_DOMESTIC = [
    6. EDUCATION
    ------------------------------------------------------------------------ */
 export const EDUCATION = [
+  { years: { en: "Nov 2026 – Present", ja: "2026年11月 – 現在" },
+    text:  { en: "Visiting Student, Seamless team (Prof. Anatole Lécuyer), Inria Rennes, France",
+             ja: "Inria Rennes（フランス）Seamless チーム（Anatole Lécuyer 教授）客員学生" } },
   { years: { en: "Jul 2026 – Sep 2026", ja: "2026年7月 – 2026年9月" },
     text:  { en: "Non-Degree Visiting Student (NDVS), Human Computer Integration Lab (Prof. Pedro Lopes), University of Chicago",
              ja: "シカゴ大学 Human Computer Integration Lab（Pedro Lopes 准教授）非学位課程 客員学生（NDVS）" } },
